@@ -7,9 +7,9 @@ import { cn } from "../utils/cn";
 export function BackgroundBoxesDemo() {
     return (
         <div
-            className="h-auto min-h-[40rem] relative w-full overflow-hidden bg-gray-900 flex flex-col items-center justify-center rounded-lg py-20">
+            className="h-auto min-h-[40rem] relative w-full overflow-hidden bg-slate-900 flex flex-col items-center justify-center rounded-lg py-20">
             <div
-                className="absolute inset-0 w-full h-full bg-slate-900 z-20 [mask-image:radial-gradient(transparent,white)] pointer-events-none" />
+                className="absolute inset-0 w-full h-full bg-gray-700 z-20 [mask-image:radial-gradient(transparent,white)] pointer-events-none" />
             <Boxes />
             <div className="max-w-7xl mx-auto p-4 flex flex-col lg:flex-row items-center justify-between gap-12 relative z-30">
                 {/* ✅ Left side - Image with Hover Effect */}
